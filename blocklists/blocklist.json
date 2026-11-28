@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-11-27T15:40:08.589032+00:00",
+    "generated_at": "2026-11-28T14:35:55.853412+00:00",
     "threshold": 0.45,
-    "total_flagged": 3126,
+    "total_flagged": 3131,
     "pds_servers_scanned": [
       "pds.louisvillebsky.app",
       "haruhwa.com",
@@ -4040,6 +4040,44 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:r7oecwhagnump2ojfbonwczf",
+      "handle": "neon1517.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:ipggeof7kqk5miidm4ukvtsq",
+      "handle": "zone2186.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:h3tgwtmxroosjnhsbtxcykww",
       "handle": "hot6561.pds.louisvillebsky.app",
       "displayName": "",
@@ -4477,6 +4515,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:vnvgul2jpwl5dlmiknnkv566",
+      "handle": "drop22140.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:oj6y6bean533ocen7fxcncip",
       "handle": "apex160.pds.louisvillebsky.app",
       "displayName": "",
@@ -4648,6 +4705,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:dudgxquq7yofix43yuhizgut",
+      "handle": "vibe4963.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:3x2tl5pawvincfgma54pbif2",
       "handle": "drift2279.pds.louisvillebsky.app",
       "displayName": "",
@@ -4686,6 +4762,44 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:vnddcznfekyvnlivd3j2x6pc",
+      "handle": "bass4099.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:qcyqd4ycknmxvcnm754teknf",
+      "handle": "flow1584.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:4ug5wea5y6tgsbpnclregmxr",
       "handle": "pull2526.pds.louisvillebsky.app",
       "displayName": "",
@@ -4707,6 +4821,120 @@
     {
       "did": "did:plc:pmxta2wrxfuw2lwfphkm56xk",
       "handle": "stem3791.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:ahxmvun4id4jexujjzqqkznz",
+      "handle": "pulse4954.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:ti3hyhdat45cruxnebvzwvpr",
+      "handle": "root3921.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:lbqtcszd65k2go4kjvjkr3yq",
+      "handle": "ultra2968.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:5xfh5uhfw5ldtulo76b66mqd",
+      "handle": "meta2874.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:2v3gjxwbce4gxirrndnecvmz",
+      "handle": "echo4726.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:tgfz42s55gclei6n6mr5duxl",
+      "handle": "cosmic4982.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.65,
@@ -4857,6 +5085,63 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:7c2d244w6xat7xncmjequk2d",
+      "handle": "pro3531.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:22pronuybllvheyzlozjj23v",
+      "handle": "alpha4465.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:psfomxm3335qzldkq5fak4wl",
+      "handle": "prime4602.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:fm5lqmdty25inns2wuvlztpp",
       "handle": "edge460.pds.louisvillebsky.app",
       "displayName": "",
@@ -4878,6 +5163,44 @@
     {
       "did": "did:plc:z5bccwkyh7z62cbvyib34u6j",
       "handle": "sigma2984.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:44mzv7cqalgo27i54vucfqgi",
+      "handle": "zero3608.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.65,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum",
+        "zero_posts"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:tcawkixtntiqk3i5l5ml5l3e",
+      "handle": "digital2577.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.65,
@@ -39036,6 +39359,63 @@
       "createdAt": "2026-05-21T06:51:42.563Z"
     },
     {
+      "did": "did:plc:o7vg4sz3fyocuw4njgkxdnq7",
+      "handle": "fastglow462938.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 12,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:6s4jsctlzzrui2d5frck2oza",
+      "handle": "softfox563485.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 14,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:kbnj6m3cpigvx34b4v4z2dbg",
+      "handle": "mintflame240363.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 16,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:d7ovokva2wci6ievcumyclba",
       "handle": "luckynode784897.pds.louisvillebsky.app",
       "displayName": "",
@@ -39089,6 +39469,25 @@
       "handlePattern": "compound_number",
       "postsCount": 0,
       "followersCount": 11,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:u4rze46wysil2muockronece",
+      "handle": "greendell836004.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 16,
       "followsCount": 10,
       "createdAt": ""
     },
@@ -39207,6 +39606,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:fcgfsknfbyqc5heeys6dkl4n",
+      "handle": "cosmicoak921025.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 8,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:5slyxnbzedqjnyhqlyj7wolz",
       "handle": "wildcloud533114.pds.louisvillebsky.app",
       "displayName": "",
@@ -39302,6 +39720,44 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:7cod7vqivi2lyy475qyctdgd",
+      "handle": "neoridge940099.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 12,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:iiykqeub427abjbjjwqqj2nd",
+      "handle": "calmray934427.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 15,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:dvtuvudfjaxqcdljawagr2zp",
       "handle": "pearliron382427.pds.louisvillebsky.app",
       "displayName": "",
@@ -39317,6 +39773,25 @@
       "handlePattern": "compound_number",
       "postsCount": 0,
       "followersCount": 10,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:pk5qnle6md53ysb6y5qdk242",
+      "handle": "rediron172879.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 7,
       "followsCount": 10,
       "createdAt": ""
     },
@@ -39361,6 +39836,25 @@
     {
       "did": "did:plc:6hjfrln7teeugvhchv2gcpaj",
       "handle": "rosewave309307.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 11,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:wp75kq6bwcnnbnlpnxe7kevl",
+      "handle": "cosmicvale827110.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.6,
@@ -39549,6 +40043,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:oc4w46skh4qyl5ygludutcmu",
+      "handle": "wildray728870.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 12,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:5425uj5wogayzuxqlr4mb5eg",
       "handle": "fluxvale708080.pds.louisvillebsky.app",
       "displayName": "",
@@ -39663,6 +40176,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:j4x3wedsdhoalmwekegtzciy",
+      "handle": "mightydusk291811.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 12,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:cwxahddjzgwhtfvxynafja2u",
       "handle": "bluemeadow245035.pds.louisvillebsky.app",
       "displayName": "",
@@ -39741,6 +40273,25 @@
     {
       "did": "did:plc:uylrikyz2npsqvxoshlimyb7",
       "handle": "keencloud825860.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:bmzaxks2utndml7x36xs5ojd",
+      "handle": "happypetal512976.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.6,
@@ -39853,8 +40404,103 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:2umzsabxrolzkm44hlfsak6v",
+      "handle": "peachforest678034.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:oskxilufobv2tdpzcdrfh7ue",
       "handle": "indigobeam657852.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:pxcpsu5eug45jcr7meskpiaa",
+      "handle": "cherryleaf168424.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:eafih3tsjhboduhdhezesg43",
+      "handle": "silversky353763.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:qc2q4ynkjlltmfhykeoj2mpg",
+      "handle": "coolheath861189.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:4476xe6dhil7b7o623lukr72",
+      "handle": "softbloom976456.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.6,
@@ -40575,6 +41221,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:qyxibhbwzwq3tts52tguz42j",
+      "handle": "brightiron821688.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:enxupfwnleufu6eoezzwhh2i",
       "handle": "fluxriver110143.pds.louisvillebsky.app",
       "displayName": "",
@@ -41045,7 +41710,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 49,
+      "followersCount": 50,
       "followsCount": 5,
       "createdAt": ""
     },
@@ -41235,7 +41900,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 28,
+      "followersCount": 29,
       "followsCount": 9,
       "createdAt": ""
     },
@@ -41957,7 +42622,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 36,
+      "followersCount": 37,
       "followsCount": 8,
       "createdAt": ""
     },
@@ -43470,6 +44135,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:jrpzg76n5lzxxhiyjij35qwq",
+      "handle": "cut273.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.55,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:firstname_number",
+        "zero_posts"
+      ],
+      "handlePattern": "firstname_number",
+      "postsCount": 0,
+      "followersCount": 0,
+      "followsCount": 0,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:hzct5pj4u65ounid2radkkmb",
       "handle": "raw844.pds.louisvillebsky.app",
       "displayName": "",
@@ -44436,7 +45120,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 13,
-      "followersCount": 94,
+      "followersCount": 95,
       "followsCount": 34,
       "createdAt": ""
     },
@@ -46038,7 +46722,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 7,
-      "followersCount": 77,
+      "followersCount": 78,
       "followsCount": 19,
       "createdAt": ""
     },
@@ -47451,60 +48135,6 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:o7vg4sz3fyocuw4njgkxdnq7",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 12,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:6s4jsctlzzrui2d5frck2oza",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 14,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:kbnj6m3cpigvx34b4v4z2dbg",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 16,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:xhzhnilbb344or4p2oyeojdn",
       "handle": "handle.invalid",
       "displayName": "",
@@ -47523,8 +48153,8 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:u4rze46wysil2muockronece",
-      "handle": "handle.invalid",
+      "did": "did:plc:iz7t5afzlrtmkmbjfkk37hnx",
+      "handle": "greenbreeze656606.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -47532,17 +48162,17 @@
         "no_avatar",
         "no_description",
         "no_display_name",
-        "zero_posts"
+        "handle_pattern:compound_number"
       ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 16,
-      "followsCount": 10,
+      "handlePattern": "compound_number",
+      "postsCount": 6,
+      "followersCount": 39,
+      "followsCount": 60,
       "createdAt": ""
     },
     {
-      "did": "did:plc:fcgfsknfbyqc5heeys6dkl4n",
-      "handle": "handle.invalid",
+      "did": "did:plc:ka6zab7dxr34vfreqkuvferg",
+      "handle": "luckycloud42028.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -47550,12 +48180,12 @@
         "no_avatar",
         "no_description",
         "no_display_name",
-        "zero_posts"
+        "handle_pattern:compound_number"
       ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 8,
-      "followsCount": 10,
+      "handlePattern": "compound_number",
+      "postsCount": 7,
+      "followersCount": 20,
+      "followsCount": 60,
       "createdAt": ""
     },
     {
@@ -47572,13 +48202,13 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 6,
-      "followersCount": 41,
+      "followersCount": 30,
       "followsCount": 59,
       "createdAt": ""
     },
     {
-      "did": "did:plc:7cod7vqivi2lyy475qyctdgd",
-      "handle": "handle.invalid",
+      "did": "did:plc:on32gayxgzugz7y6idtytyff",
+      "handle": "cosmicjade820147.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -47586,48 +48216,12 @@
         "no_avatar",
         "no_description",
         "no_display_name",
-        "zero_posts"
+        "handle_pattern:compound_number"
       ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 12,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:iiykqeub427abjbjjwqqj2nd",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 15,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:pk5qnle6md53ysb6y5qdk242",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 7,
-      "followsCount": 10,
+      "handlePattern": "compound_number",
+      "postsCount": 7,
+      "followersCount": 34,
+      "followsCount": 60,
       "createdAt": ""
     },
     {
@@ -47644,7 +48238,7 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 7,
-      "followersCount": 41,
+      "followersCount": 37,
       "followsCount": 60,
       "createdAt": ""
     },
@@ -47667,24 +48261,6 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:wp75kq6bwcnnbnlpnxe7kevl",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 11,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:ecbgnhlopjhgjd7zqieikmn5",
       "handle": "aquajade893158.pds.louisvillebsky.app",
       "displayName": "",
@@ -47698,7 +48274,7 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 7,
-      "followersCount": 45,
+      "followersCount": 33,
       "followsCount": 59,
       "createdAt": ""
     },
@@ -47721,8 +48297,8 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:oc4w46skh4qyl5ygludutcmu",
-      "handle": "handle.invalid",
+      "did": "did:plc:wd2i5oz6tkx345n3tjpbgkor",
+      "handle": "keenbird33677.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -47730,12 +48306,12 @@
         "no_avatar",
         "no_description",
         "no_display_name",
-        "zero_posts"
+        "handle_pattern:compound_number"
       ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 12,
-      "followsCount": 10,
+      "handlePattern": "compound_number",
+      "postsCount": 7,
+      "followersCount": 40,
+      "followsCount": 60,
       "createdAt": ""
     },
     {
@@ -47752,7 +48328,7 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 7,
-      "followersCount": 41,
+      "followersCount": 31,
       "followsCount": 60,
       "createdAt": ""
     },
@@ -47770,26 +48346,8 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 7,
-      "followersCount": 45,
+      "followersCount": 31,
       "followsCount": 60,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:j4x3wedsdhoalmwekegtzciy",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 12,
-      "followsCount": 10,
       "createdAt": ""
     },
     {
@@ -47806,8 +48364,26 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 6,
-      "followersCount": 39,
+      "followersCount": 31,
       "followsCount": 60,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:jfdj7f5fum322425mpiqsg2z",
+      "handle": "mightyisle616756.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.45,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 7,
+      "followersCount": 37,
+      "followsCount": 59,
       "createdAt": ""
     },
     {
@@ -48028,7 +48604,7 @@
     },
     {
       "did": "did:plc:dsmn6xp35bb72qlk6mc67wv6",
-      "handle": "handle.invalid",
+      "handle": "mintvale5350897.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -48064,7 +48640,7 @@
     },
     {
       "did": "did:plc:mzrwrg6xyfplyjjvb3yornx7",
-      "handle": "handle.invalid",
+      "handle": "frostcloud2460031.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -48118,25 +48694,7 @@
     },
     {
       "did": "did:plc:4wyfbamysw33irsqn4yd47ry",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:bmzaxks2utndml7x36xs5ojd",
-      "handle": "handle.invalid",
+      "handle": "pearlpetal1646265.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -48154,7 +48712,7 @@
     },
     {
       "did": "did:plc:tm54uo4a5yox4p3a2gmqd4gt",
-      "handle": "handle.invalid",
+      "handle": "pearlgrove9261919.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -48424,7 +48982,7 @@
     },
     {
       "did": "did:plc:k2k5q37kanf3dvcckpbfkmfc",
-      "handle": "handle.invalid",
+      "handle": "mintfeather9493118.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -48820,7 +49378,7 @@
     },
     {
       "did": "did:plc:nrj3zcthmuww2lbanqgqa5zf",
-      "handle": "handle.invalid",
+      "handle": "cherrydell6134510.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -48982,7 +49540,7 @@
     },
     {
       "did": "did:plc:4hsiugh5zrhnmsu6q4eq5wsf",
-      "handle": "handle.invalid",
+      "handle": "plumstar2430480.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49468,7 +50026,7 @@
     },
     {
       "did": "did:plc:vgtqfygv3kmqdi5ro2ftkwal",
-      "handle": "handle.invalid",
+      "handle": "rubystar2318623.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49774,7 +50332,7 @@
     },
     {
       "did": "did:plc:jzfkzkdpaatb3jzja4yyvfyj",
-      "handle": "handle.invalid",
+      "handle": "aquairon2270514.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49810,7 +50368,7 @@
     },
     {
       "did": "did:plc:am7k6hyvxvs4rdwenthci4l7",
-      "handle": "handle.invalid",
+      "handle": "mightyvale4524575.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49846,7 +50404,7 @@
     },
     {
       "did": "did:plc:kootutdvs6ubit3mb756xpos",
-      "handle": "handle.invalid",
+      "handle": "wildnova8351355.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49882,7 +50440,7 @@
     },
     {
       "did": "did:plc:2cjyq6vfzt7667d3nrhmi7g5",
-      "handle": "handle.invalid",
+      "handle": "cosmicriver3554241.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49900,7 +50458,7 @@
     },
     {
       "did": "did:plc:rirsrp4vk3ulfzvoj5wynhgz",
-      "handle": "handle.invalid",
+      "handle": "wildcloud6111028.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49918,7 +50476,7 @@
     },
     {
       "did": "did:plc:6ckk3lzz4z2pkl2j36cstjle",
-      "handle": "handle.invalid",
+      "handle": "sagebloom5256661.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49954,7 +50512,7 @@
     },
     {
       "did": "did:plc:h6ontlr3e76aawk45otp7dx4",
-      "handle": "handle.invalid",
+      "handle": "sagemoon7514027.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49990,25 +50548,7 @@
     },
     {
       "did": "did:plc:t3pwqdxz4sfkciccsy2uyo2c",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:2umzsabxrolzkm44hlfsak6v",
-      "handle": "handle.invalid",
+      "handle": "velvetgrove5034155.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50026,7 +50566,7 @@
     },
     {
       "did": "did:plc:bo4x4ulk6obtmkg4mtmnyq6w",
-      "handle": "handle.invalid",
+      "handle": "redcat4937284.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50044,7 +50584,7 @@
     },
     {
       "did": "did:plc:b5527dcodixe62dsn76ypk73",
-      "handle": "handle.invalid",
+      "handle": "coolaurora1869125.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50062,7 +50602,7 @@
     },
     {
       "did": "did:plc:dy3o43ntvmq77lb623vi7wgp",
-      "handle": "handle.invalid",
+      "handle": "onyxnode8710812.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50080,7 +50620,7 @@
     },
     {
       "did": "did:plc:pewxpdso3gmuzlwogzbqsn5q",
-      "handle": "handle.invalid",
+      "handle": "coralaurora5071701.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50116,7 +50656,7 @@
     },
     {
       "did": "did:plc:qirwju5b4xvyhu6ywwvzojek",
-      "handle": "handle.invalid",
+      "handle": "peachheath4309475.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50170,7 +50710,7 @@
     },
     {
       "did": "did:plc:ivphzxjnvcel5zq2ovfmzzri",
-      "handle": "handle.invalid",
+      "handle": "snowlake1745461.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50206,7 +50746,7 @@
     },
     {
       "did": "did:plc:hmyfpqtv6eja56ibu5njr2eo",
-      "handle": "handle.invalid",
+      "handle": "calmglade2206098.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50242,7 +50782,7 @@
     },
     {
       "did": "did:plc:67cphkjgwm74o4q6zwnsbvm2",
-      "handle": "handle.invalid",
+      "handle": "fluxray3537225.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50260,7 +50800,7 @@
     },
     {
       "did": "did:plc:eh5pwhcckgvtwtu7chmjhvwi",
-      "handle": "handle.invalid",
+      "handle": "fastnova3320649.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50278,7 +50818,7 @@
     },
     {
       "did": "did:plc:id7yn2yvluyt5s5f6a75zhqr",
-      "handle": "handle.invalid",
+      "handle": "brightwave3446332.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50296,7 +50836,7 @@
     },
     {
       "did": "did:plc:f4ozwqlzig7lhbd5abs3wttp",
-      "handle": "handle.invalid",
+      "handle": "onyxspring9683566.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50331,26 +50871,8 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:pxcpsu5eug45jcr7meskpiaa",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:fj6hdc3is5jxznaidi7vjws5",
-      "handle": "handle.invalid",
+      "handle": "dawnbreeze7545386.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50386,7 +50908,7 @@
     },
     {
       "did": "did:plc:keuvkqlk2dadgac2lhjt2po5",
-      "handle": "handle.invalid",
+      "handle": "pearlcloud7381512.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50404,7 +50926,7 @@
     },
     {
       "did": "did:plc:ukwgi3o5wichtscau5xtvmzm",
-      "handle": "handle.invalid",
+      "handle": "cherryheath7538357.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50440,43 +50962,7 @@
     },
     {
       "did": "did:plc:gqgnvn4msc4yqhgdh2mvjf6z",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:eafih3tsjhboduhdhezesg43",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:qc2q4ynkjlltmfhykeoj2mpg",
-      "handle": "handle.invalid",
+      "handle": "tinydawn2867620.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50494,7 +50980,7 @@
     },
     {
       "did": "did:plc:jjnu6hjlyri7ptx44vaili73",
-      "handle": "handle.invalid",
+      "handle": "redgrove8659977.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50530,7 +51016,7 @@
     },
     {
       "did": "did:plc:oc63nl5pey6phocbxnl47iwr",
-      "handle": "handle.invalid",
+      "handle": "clevermoon6517723.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50601,26 +51087,8 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:4476xe6dhil7b7o623lukr72",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:qkrytheuykhsvfyescapqmqa",
-      "handle": "handle.invalid",
+      "handle": "shinymoon7118947.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50638,7 +51106,7 @@
     },
     {
       "did": "did:plc:kk553rprh7wyl6bqbga4f33g",
-      "handle": "handle.invalid",
+      "handle": "coolglow2871259.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50674,7 +51142,7 @@
     },
     {
       "did": "did:plc:pvcsdj26seexbq2dbfsaqxrb",
-      "handle": "handle.invalid",
+      "handle": "boldstar9356715.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -52924,7 +53392,7 @@
     },
     {
       "did": "did:plc:pnzwvbja67gvg4tdykza5eab",
-      "handle": "handle.invalid",
+      "handle": "bluebird1245787.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -52978,7 +53446,7 @@
     },
     {
       "did": "did:plc:p7ymnliv7qvvcsdebj3kq6jj",
-      "handle": "handle.invalid",
+      "handle": "keendusk8448771.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -57423,26 +57891,8 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:qyxibhbwzwq3tts52tguz42j",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:6ujyobbm25kjto3cqtabyu4t",
-      "handle": "handle.invalid",
+      "handle": "amberray7555579.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -57568,7 +58018,7 @@
     },
     {
       "did": "did:plc:ci3qra7i6synegs63damrjla",
-      "handle": "handle.invalid",
+      "handle": "limewind5396897.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -57783,332 +58233,8 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:r7oecwhagnump2ojfbonwczf",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:ipggeof7kqk5miidm4ukvtsq",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:wuzjd4hww47mkf6pmg7dml6o",
       "handle": "hq3387.pds.louisvillebsky.app",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:vnvgul2jpwl5dlmiknnkv566",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:dudgxquq7yofix43yuhizgut",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:vnddcznfekyvnlivd3j2x6pc",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:qcyqd4ycknmxvcnm754teknf",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:ahxmvun4id4jexujjzqqkznz",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:ti3hyhdat45cruxnebvzwvpr",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:lbqtcszd65k2go4kjvjkr3yq",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:5xfh5uhfw5ldtulo76b66mqd",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:2v3gjxwbce4gxirrndnecvmz",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:jrpzg76n5lzxxhiyjij35qwq",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:tgfz42s55gclei6n6mr5duxl",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:7c2d244w6xat7xncmjequk2d",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:22pronuybllvheyzlozjj23v",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:psfomxm3335qzldkq5fak4wl",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:44mzv7cqalgo27i54vucfqgi",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 0,
-      "followsCount": 0,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:tcawkixtntiqk3i5l5ml5l3e",
-      "handle": "handle.invalid",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
