@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T14:35:55.853412+00:00",
+    "generated_at": "2026-11-29T14:36:57.797964+00:00",
     "threshold": 0.45,
     "total_flagged": 3131,
     "pds_servers_scanned": [
@@ -39454,6 +39454,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:xhzhnilbb344or4p2oyeojdn",
+      "handle": "mintleaf918251.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 9,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:amvm3fbcmz76olmd6guj6bgh",
       "handle": "calmiron736404.pds.louisvillebsky.app",
       "displayName": "",
@@ -39834,6 +39853,25 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:ywhu6n6i2m5fbaeuyhk4etrh",
+      "handle": "calmriver703154.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 9,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:6hjfrln7teeugvhchv2gcpaj",
       "handle": "rosewave309307.pds.louisvillebsky.app",
       "displayName": "",
@@ -39868,6 +39906,25 @@
       "handlePattern": "compound_number",
       "postsCount": 0,
       "followersCount": 11,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:y6mvk22tsfoswxyps3b3umpk",
+      "handle": "sageiron85635.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 8,
       "followsCount": 10,
       "createdAt": ""
     },
@@ -40229,6 +40286,25 @@
       "handlePattern": "compound_number",
       "postsCount": 0,
       "followersCount": 12,
+      "followsCount": 10,
+      "createdAt": ""
+    },
+    {
+      "did": "did:plc:xsvmqvwhxfp7sd3owdfhhrpu",
+      "handle": "skycloud757569.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.6,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:compound_number",
+        "zero_posts"
+      ],
+      "handlePattern": "compound_number",
+      "postsCount": 0,
+      "followersCount": 16,
       "followsCount": 10,
       "createdAt": ""
     },
@@ -41501,7 +41577,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 71,
+      "followersCount": 72,
       "followsCount": 6,
       "createdAt": ""
     },
@@ -41577,7 +41653,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 24,
+      "followersCount": 25,
       "followsCount": 7,
       "createdAt": ""
     },
@@ -41691,7 +41767,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 64,
+      "followersCount": 65,
       "followsCount": 6,
       "createdAt": ""
     },
@@ -41710,7 +41786,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 50,
+      "followersCount": 51,
       "followsCount": 5,
       "createdAt": ""
     },
@@ -41843,7 +41919,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 24,
+      "followersCount": 26,
       "followsCount": 4,
       "createdAt": ""
     },
@@ -42489,7 +42565,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 25,
+      "followersCount": 26,
       "followsCount": 7,
       "createdAt": ""
     },
@@ -42679,7 +42755,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 61,
+      "followersCount": 62,
       "followsCount": 6,
       "createdAt": ""
     },
@@ -43327,25 +43403,6 @@
       "postsCount": 8,
       "followersCount": 2,
       "followsCount": 16,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:zqpa3spthmsmhdo4opjeyh5d",
-      "handle": "glow153.pds.louisvillebsky.app",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.56,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "handle_pattern:random_alphanum",
-        "elevated_follow_ratio:6.0"
-      ],
-      "handlePattern": "random_alphanum",
-      "postsCount": 6,
-      "followersCount": 3,
-      "followsCount": 18,
       "createdAt": ""
     },
     {
@@ -44054,7 +44111,7 @@
       ],
       "handlePattern": "consonant_cluster",
       "postsCount": 7,
-      "followersCount": 50,
+      "followersCount": 51,
       "followsCount": 17,
       "createdAt": ""
     },
@@ -44832,7 +44889,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 11,
-      "followersCount": 56,
+      "followersCount": 57,
       "followsCount": 38,
       "createdAt": ""
     },
@@ -45102,7 +45159,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 11,
-      "followersCount": 31,
+      "followersCount": 32,
       "followsCount": 23,
       "createdAt": ""
     },
@@ -45120,7 +45177,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 13,
-      "followersCount": 95,
+      "followersCount": 96,
       "followsCount": 34,
       "createdAt": ""
     },
@@ -45408,7 +45465,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 12,
-      "followersCount": 75,
+      "followersCount": 76,
       "followsCount": 32,
       "createdAt": ""
     },
@@ -45552,7 +45609,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 13,
-      "followersCount": 11,
+      "followersCount": 12,
       "followsCount": 33,
       "createdAt": ""
     },
@@ -45570,7 +45627,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 9,
-      "followersCount": 91,
+      "followersCount": 92,
       "followsCount": 34,
       "createdAt": ""
     },
@@ -45732,7 +45789,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 8,
-      "followersCount": 41,
+      "followersCount": 42,
       "followsCount": 22,
       "createdAt": ""
     },
@@ -45912,7 +45969,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 7,
-      "followersCount": 24,
+      "followersCount": 25,
       "followsCount": 20,
       "createdAt": ""
     },
@@ -45966,7 +46023,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 7,
-      "followersCount": 21,
+      "followersCount": 22,
       "followsCount": 16,
       "createdAt": ""
     },
@@ -46038,7 +46095,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 7,
-      "followersCount": 50,
+      "followersCount": 51,
       "followsCount": 26,
       "createdAt": ""
     },
@@ -46146,7 +46203,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 8,
-      "followersCount": 44,
+      "followersCount": 45,
       "followsCount": 34,
       "createdAt": ""
     },
@@ -46164,7 +46221,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 8,
-      "followersCount": 32,
+      "followersCount": 33,
       "followsCount": 20,
       "createdAt": ""
     },
@@ -46529,6 +46586,24 @@
       "createdAt": ""
     },
     {
+      "did": "did:plc:zqpa3spthmsmhdo4opjeyh5d",
+      "handle": "glow153.pds.louisvillebsky.app",
+      "displayName": "",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.5,
+      "signals": [
+        "no_avatar",
+        "no_description",
+        "no_display_name",
+        "handle_pattern:random_alphanum"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 6,
+      "followersCount": 4,
+      "followsCount": 18,
+      "createdAt": ""
+    },
+    {
       "did": "did:plc:o2rcxdajfhjqpwlfnxj3yyzi",
       "handle": "fayeking.pds.louisvillebsky.app",
       "displayName": "",
@@ -46596,7 +46671,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 7,
-      "followersCount": 38,
+      "followersCount": 39,
       "followsCount": 19,
       "createdAt": ""
     },
@@ -46794,7 +46869,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 8,
-      "followersCount": 27,
+      "followersCount": 28,
       "followsCount": 21,
       "createdAt": ""
     },
@@ -47298,7 +47373,7 @@
       ],
       "handlePattern": "firstname_number",
       "postsCount": 1,
-      "followersCount": 16,
+      "followersCount": 17,
       "followsCount": 10,
       "createdAt": ""
     },
@@ -48135,24 +48210,6 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:xhzhnilbb344or4p2oyeojdn",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 9,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:iz7t5afzlrtmkmbjfkk37hnx",
       "handle": "greenbreeze656606.pds.louisvillebsky.app",
       "displayName": "",
@@ -48243,24 +48300,6 @@
       "createdAt": ""
     },
     {
-      "did": "did:plc:ywhu6n6i2m5fbaeuyhk4etrh",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 9,
-      "followsCount": 10,
-      "createdAt": ""
-    },
-    {
       "did": "did:plc:ecbgnhlopjhgjd7zqieikmn5",
       "handle": "aquajade893158.pds.louisvillebsky.app",
       "displayName": "",
@@ -48276,24 +48315,6 @@
       "postsCount": 7,
       "followersCount": 33,
       "followsCount": 59,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:y6mvk22tsfoswxyps3b3umpk",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 8,
-      "followsCount": 10,
       "createdAt": ""
     },
     {
@@ -48364,7 +48385,7 @@
       ],
       "handlePattern": "compound_number",
       "postsCount": 6,
-      "followersCount": 31,
+      "followersCount": 32,
       "followsCount": 60,
       "createdAt": ""
     },
@@ -48384,24 +48405,6 @@
       "postsCount": 7,
       "followersCount": 37,
       "followsCount": 59,
-      "createdAt": ""
-    },
-    {
-      "did": "did:plc:xsvmqvwhxfp7sd3owdfhhrpu",
-      "handle": "handle.invalid",
-      "displayName": "",
-      "pds": "pds.louisvillebsky.app",
-      "botScore": 0.45,
-      "signals": [
-        "no_avatar",
-        "no_description",
-        "no_display_name",
-        "zero_posts"
-      ],
-      "handlePattern": "other",
-      "postsCount": 0,
-      "followersCount": 16,
-      "followsCount": 10,
       "createdAt": ""
     },
     {
@@ -48622,7 +48625,7 @@
     },
     {
       "did": "did:plc:z4cyazyik2sjyus2vahxcnke",
-      "handle": "handle.invalid",
+      "handle": "velvetdusk9247317.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49018,7 +49021,7 @@
     },
     {
       "did": "did:plc:zdt4eyrb7wytzhj7kobajyzs",
-      "handle": "handle.invalid",
+      "handle": "mintoak7529593.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -49954,7 +49957,7 @@
     },
     {
       "did": "did:plc:zo7nq3xhwsyyvbgclbyskyke",
-      "handle": "handle.invalid",
+      "handle": "frostforest5587869.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50530,7 +50533,7 @@
     },
     {
       "did": "did:plc:xwbzda7c6yia2ybqjkk4s2y3",
-      "handle": "handle.invalid",
+      "handle": "frostpetal8502907.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
@@ -50944,7 +50947,7 @@
     },
     {
       "did": "did:plc:xccvrrb7lz3knvwt6wl6nwbu",
-      "handle": "handle.invalid",
+      "handle": "ashstar7243320.pds.louisvillebsky.app",
       "displayName": "",
       "pds": "pds.louisvillebsky.app",
       "botScore": 0.45,
