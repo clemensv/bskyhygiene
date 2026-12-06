@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T14:45:41.133783+00:00",
+    "generated_at": "2026-12-06T14:44:25.615228+00:00",
     "threshold": 0.45,
     "total_flagged": 3131,
     "pds_servers_scanned": [
@@ -39300,7 +39300,7 @@
       ],
       "handlePattern": "consonant_cluster",
       "postsCount": 0,
-      "followersCount": 36,
+      "followersCount": 37,
       "followsCount": 11,
       "createdAt": "2026-04-04T12:35:43.151Z"
     },
