@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T21:27:38.786236+00:00",
+    "generated_at": "2026-12-11T22:29:15.230174+00:00",
     "threshold": 0.45,
-    "total_flagged": 3130,
+    "total_flagged": 3131,
     "pds_servers_scanned": [
       "pds.louisvillebsky.app",
       "haruhwa.com",
@@ -41957,7 +41957,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 55,
+      "followersCount": 54,
       "followsCount": 9,
       "createdAt": ""
     },
@@ -42223,7 +42223,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 10,
+      "followersCount": 11,
       "followsCount": 4,
       "createdAt": ""
     },
@@ -42261,7 +42261,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 7,
+      "followersCount": 6,
       "followsCount": 7,
       "createdAt": ""
     },
@@ -42584,7 +42584,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 1,
-      "followersCount": 8,
+      "followersCount": 7,
       "followsCount": 10,
       "createdAt": ""
     },
@@ -45087,7 +45087,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 13,
-      "followersCount": 32,
+      "followersCount": 31,
       "followsCount": 25,
       "createdAt": ""
     },
@@ -45393,7 +45393,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 13,
-      "followersCount": 72,
+      "followersCount": 73,
       "followsCount": 35,
       "createdAt": ""
     },
@@ -45699,7 +45699,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 9,
-      "followersCount": 54,
+      "followersCount": 53,
       "followsCount": 24,
       "createdAt": ""
     },
@@ -46329,7 +46329,7 @@
       ],
       "handlePattern": "random_alphanum",
       "postsCount": 7,
-      "followersCount": 42,
+      "followersCount": 41,
       "followsCount": 18,
       "createdAt": ""
     },
@@ -47430,7 +47430,7 @@
       ],
       "handlePattern": "adjective_noun",
       "postsCount": 1,
-      "followersCount": 35,
+      "followersCount": 34,
       "followsCount": 3,
       "createdAt": ""
     },
@@ -48030,6 +48030,23 @@
       "followersCount": 0,
       "followsCount": 0,
       "createdAt": ""
+    },
+    {
+      "did": "did:plc:vbvtt24hyl6adfz635p2yi26",
+      "handle": "jameslane.pds.louisvillebsky.app",
+      "displayName": "Omar R",
+      "pds": "pds.louisvillebsky.app",
+      "botScore": 0.45,
+      "signals": [
+        "no_description",
+        "handle_pattern:random_alphanum",
+        "follow_only_no_followers"
+      ],
+      "handlePattern": "random_alphanum",
+      "postsCount": 12,
+      "followersCount": 0,
+      "followsCount": 26,
+      "createdAt": "2026-05-16T14:04:40.765Z"
     },
     {
       "did": "did:plc:rjab7edhl664cuwrhiqadq7y",

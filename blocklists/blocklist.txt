@@ -2534,6 +2534,7 @@ did:plc:kliooivmbdmb3kdm6pzrodir
 did:plc:rnl5a3h3y56adosr2bbyclff
 did:plc:vmkbi6hqftyijffu4xpsopkl
 did:plc:jb2lhr2ppn2scqmdpmbosyv2
+did:plc:vbvtt24hyl6adfz635p2yi26
 did:plc:rjab7edhl664cuwrhiqadq7y
 did:plc:v2depcdqbjqvlseyomvkykb2
 did:plc:t5vceukhgslkl4l5mb4es6xt
