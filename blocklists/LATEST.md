@@ -1,7 +1,7 @@
-## Blocklist Update 2026-12-13
+## Blocklist Update 2026-12-14
 
 | Metric | Count |
 |--------|-------|
-| Total flagged | 3131 |
+| Total flagged | 4 |
 | High score (≥0.7) | 1 |
-| Medium score (0.45–0.7) | 3130 |
+| Medium score (0.45–0.7) | 3 |
