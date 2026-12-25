@@ -1,4 +1,4 @@
-## Blocklist Update 2026-12-24
+## Blocklist Update 2026-12-25
 
 | Metric | Count |
 |--------|-------|
